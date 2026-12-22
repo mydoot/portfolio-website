@@ -2766,6 +2766,33 @@ body.single #wrapper {
   width: 100%;
 }
 
+/* Sidebar */
+#sidebar {
+  margin-right: 3em;
+  min-width: 22em;
+  width: 22em;
+}
+#sidebar > * {
+  border-top: solid 1px rgba(160, 160, 160, 0.3);
+  margin: 3em 0 0 0;
+  padding: 3em 0 0 0;
+}
+#sidebar > :first-child {
+  border-top: 0;
+  margin-top: 0;
+  padding-top: 0;
+}
+@media screen and (max-width: 1280px) {
+  #sidebar {
+    border-top: solid 1px rgba(160, 160, 160, 0.3);
+    margin: 3em 0 0 0;
+    min-width: 0;
+    padding: 3em 0 0 0;
+    width: 100%;
+    overflow-x: hidden;
+  }
+}
+
 /* Intro */
 #intro .logo {
   border-bottom: 0;
@@ -2933,8 +2960,8 @@ body.is-menu-visible #menu {
 }
 
 .swiper {
-  --swiper-navigation-color: #000000;
-  --swiper-pagination-color: #000000;
+  --swiper-navigation-color: #fbfbfb;
+  --swiper-pagination-color: #fbfbfb;
   max-width: 800px;
   max-height: 800px;
   margin: 0 auto 1em auto;
@@ -2944,6 +2971,50 @@ body.is-menu-visible #menu {
 svg.logo {
   width: 12px;
   height: auto;
+}
+
+ul.posts.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14em, 1fr));
+  gap: 2em;
+}
+ul.posts.skill-grid li {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+ul.mini-post.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14em, 1fr));
+  gap: 2em;
+}
+ul.mini-post.skill-grid li {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.mini-posts.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20em, 1fr));
+  gap: 2em;
+}
+.mini-posts.project-grid .mini-post {
+  margin: 0;
+}
+.mini-posts.project-grid .image {
+  overflow: hidden;
+}
+.mini-posts.project-grid .image img {
+  width: 100%;
+  height: 20em;
+  object-fit: cover;
+}
+
+.mini-posts.project-grid .mini-post footer {
+  display: grid;
+  order: -1;
 }
 
 /*# sourceMappingURL=main.css.map */
