@@ -3017,9 +3017,10 @@ ul.mini-post.skill-grid li {
   order: -1;
 }
 
-.featured {
+.featured-title {
   font-size: 2em;
-  text-align: center;
+  display: flex;
+  justify-content: center;
 }
 
 /*# sourceMappingURL=main.css.map */
