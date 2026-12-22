@@ -3042,6 +3042,14 @@ ul.mini-post.skill-grid li {
   line-height: 1.5;
 }
 
+.mini-posts.project-grid .mini-post p {
+  font-size: 0.75em;
+  text-transform: none;
+  letter-spacing: normal;
+  margin: -0.1em 0 1.2em 0;
+  line-height: 1.5;
+}
+
 .mini-posts.project-grid .mini-post footer {
   display: grid;
   order: -1;
