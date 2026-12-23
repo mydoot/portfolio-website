@@ -37,30 +37,3 @@
 	}
 }
 
-@media screen and (max-width: 1280px) {
-	#wrapper {
-		display: flex;
-		flex-direction: column;
-	}
-
-	// lets the sidebar's sections be ordered alongside #main
-	#sidebar {
-		display: contents;
-	}
-
-	#header {
-		order: 0;
-	}
-
-	#intro {
-		order: 1;
-	}
-
-	#main {
-		order: 2;
-	}
-
-	#sidebar>section:not(#intro) {
-		order: 3;
-	}
-}
