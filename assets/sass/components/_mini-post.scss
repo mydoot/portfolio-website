@@ -9,9 +9,10 @@
 	.mini-post {
 		@include vendor('display', 'flex');
 		@include vendor('flex-direction', 'column-reverse');
-		background: _palette(bg);
-		border: solid 1px _palette(border);
+		background: _palette(bg-alt2);
+		//border: solid 1px _palette(border);
 		margin: 0 0 _size(element-margin) 0;
+		border-radius: 20px;
 
 		.image {
 			overflow: hidden;
@@ -25,6 +26,7 @@
 			&:hover {
 				img {
 					@include vendor('transform', 'scale(1.05)');
+					border-radius: 20px;
 				}
 			}
 		}
